@@ -1,0 +1,20 @@
+{
+  "name": "types-to-json-schema",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "vitest": "^4.0.6"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@ark/attest": "^0.53.0",
+    "arktype": "^2.1.25"
+  }
+}
