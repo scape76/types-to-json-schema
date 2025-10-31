@@ -4,8 +4,8 @@ const target = "types.ts";
 
 const registry = compile(target);
 
-const GodType = toArkTypeSchema(registry, "GodType");
+const typeSchema = toArkTypeSchema(registry, "User");
 
-const res = GodType.toJsonSchema();
+const res = typeSchema.toJsonSchema();
 
 Bun.write("result.json", JSON.stringify(res, null, 2));

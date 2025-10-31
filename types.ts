@@ -15,12 +15,8 @@ type ComplexType = {
 type Status = "active" | "inactive" | "pending";
 
 type User = {
-  id: number;
-  username: string;
-  email?: string;
-  status: Status;
-  tags: string[];
-  metadata: Record<string, unknown>;
+  name: string;
+  age: number;
 };
 
 type ApiResponse<T> = {
