@@ -4,7 +4,7 @@ const target = "types.ts";
 
 const registry = compile(target);
 
-const typeSchema = toArkTypeSchema(registry, "User");
+const typeSchema = toArkTypeSchema(registry, "GodType");
 
 const res = typeSchema.toJsonSchema();
 
